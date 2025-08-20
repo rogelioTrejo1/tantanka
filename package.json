@@ -3,10 +3,11 @@
   "private": true,
   "version": "0.1.0",
   "description": "Tatanka Monorepo",
+  "type": "module",
   "scripts": {
     "lint": "eslint . --ext .ts",
     "lint:fix": "eslint . --ext .ts --fix",
-    "build": "tsc -b",
+    "build": "tsc -b --watch",
     "clean": "rimraf packages/*/dist",
     "publish:core": "pnpm --filter @tatanka/core publish --access public",
     "publish:cli": "pnpm --filter @tatanka/cli publish --access public"
