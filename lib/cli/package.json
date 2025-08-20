@@ -1,0 +1,31 @@
+{
+  "name": "@tatanka/cli",
+  "version": "0.1.0",
+  "description": "CLI tool for Tatanka framework",
+  "bin": {
+    "tatanka": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "framework",
+    "cli",
+    "typescript",
+    "tatanka"
+  ],
+  "author": "",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@tatanka/core": "0.1.0"
+  }
+}

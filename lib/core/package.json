@@ -1,0 +1,25 @@
+{
+  "name": "@tatanka/core",
+  "version": "0.1.0",
+  "description": "Core library for Tatanka framework",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "framework",
+    "backend",
+    "core",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}
