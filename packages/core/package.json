@@ -6,8 +6,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsc -b",
-    "prepublishOnly": "pnpm build"
+    "build": "tsc -b"
   },
   "keywords": [
     "framework",

@@ -23,12 +23,21 @@ export default [
       eqeqeq: ["error", "always"],
       "no-var": "error",
       "prefer-const": "error",
-      "no-unused-vars": "warn",
+      "no-unused-vars": "off",
       "no-console": "off",
       "comma-dangle": ["error", "never"],
       curly: ["error", "multi-line"],
       "keyword-spacing": ["error"],
-      "space-before-function-paren": ["error", "never"]
+      "space-before-function-paren": ["error", "never"],
+      "@typescript-eslint/no-unused-vars": [
+        "warn",
+        {
+          "argsIgnorePattern": "^_",
+          "varsIgnorePattern": "^_",
+          "caughtErrorsIgnorePattern": "^_",
+          "ignoreRestSiblings": true
+        }
+      ]
     }
   },
   {
